@@ -81,6 +81,8 @@ aerial-bird-drone-classification/
 ## 🚀 How to Run
 Requires **Python 3.10–3.12** (TensorFlow does not yet support newer versions).
 
+Training notebook on Kaggle: https://www.kaggle.com/code/flowerbot/aerialdetection
+
 ```bash
 # 1. Clone the repository
 git clone https://github.com/robot1-maker/aerial-bird-drone-classification.git
