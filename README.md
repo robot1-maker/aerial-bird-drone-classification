@@ -59,8 +59,11 @@ Upload an aerial image and the app shows:
 - an adjustable decision threshold in the sidebar
 
 ### Demo
-![Bird prediction](demo_bird.png)
-![Drone prediction](demo_drone.png)
+**Bird prediction**
+![Bird prediction](demo_bird.jpg)
+
+**Drone prediction**
+![Drone prediction](demo_drone.jpg)
 
 ## 📁 Project Structure
 ```
@@ -70,8 +73,8 @@ aerial-bird-drone-classification/
 ├── best_model.keras               # Best trained model (MobileNetV2)
 ├── model_comparison_report.md     # Model comparison report
 ├── requirements.txt               # Python dependencies
-├── demo_bird.png                  # App screenshot (bird)
-├── demo_drone.png                 # App screenshot (drone)
+├── demo_bird.jpg                  # App screenshot (bird)
+├── demo_drone.jpg                 # App screenshot (drone)
 └── README.md
 ```
 
